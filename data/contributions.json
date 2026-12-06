@@ -1,22 +1,22 @@
 {
   "username": "Sridhar-FullStack-Dev",
-  "generated_at": "2026-12-05T15:40:35Z",
+  "generated_at": "2026-12-06T15:42:11Z",
   "range": {
-    "start": "2025-11-30",
+    "start": "2025-12-07",
+    "end": "2026-12-06"
+  },
+  "total_contributions": 2250,
+  "active_days": 263,
+  "avg_per_active_day": 8.6,
+  "current_streak": {
+    "length": 69,
+    "start": "2026-09-28",
     "end": "2026-12-05"
   },
-  "total_contributions": 2256,
-  "active_days": 264,
-  "avg_per_active_day": 8.5,
-  "current_streak": {
-    "length": 68,
-    "start": "2026-09-28",
-    "end": "2026-12-04"
-  },
   "longest_streak": {
-    "length": 68,
+    "length": 69,
     "start": "2026-09-28",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "best_day": {
     "date": "2026-06-24",
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 0
-    },
-    {
       "month": "2025-12",
-      "total": 77
+      "total": 68
     },
     {
       "month": "2026-01",
@@ -77,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 11
+      "total": 14
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 4,
-      "level": 1
-    },
     {
       "date": "2025-12-07",
       "count": 3,
@@ -1933,6 +1894,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
